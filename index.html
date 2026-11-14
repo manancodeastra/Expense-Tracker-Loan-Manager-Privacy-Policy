@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<!--
+  Privacy Policy - Expense Tracker & Loan Manager (HitBit Codes)
+  Self-contained page: no external files, fonts or scripts.
+
+  Support email: hitbitcodes@gmail.com
+
+  Google Sites: Insert > Embed > "Embed code" > paste this whole file > Next > Insert,
+  then drag the embed box to full width and make it tall enough (no inner scrollbar).
+  Also works as a normal page on GitHub Pages / Firebase Hosting / any web host.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy - Expense Tracker &amp; Loan Manager</title>
+<meta name="description" content="Privacy Policy for Expense Tracker &amp; Loan Manager by HitBit Codes - an offline expense tracker, budget planner, cashbook and loan tracker for Android. Your financial data stays on your phone.">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Privacy Policy - Expense Tracker &amp; Loan Manager">
+<meta property="og:description" content="Offline expense tracker, budget planner and loan manager. Your financial data stays on your phone.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Expense Tracker & Loan Manager",
+  "operatingSystem": "Android",
+  "applicationCategory": "FinanceApplication",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "author": { "@type": "Organization", "name": "HitBit Codes" },
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.hitbitcodes.expensemanager",
+  "installUrl": "https://play.google.com/store/apps/details?id=com.hitbitcodes.expensemanager"
+}
+</script>
+<style>
+  :root {
+    --bg: #f4faf6;
+    --card: #ffffff;
+    --ink: #1c2b22;
+    --muted: #5b6b61;
+    --line: #dbe9df;
+    --brand: #1e6b3d;
+    --brand-2: #2f8f57;
+    --mint: #e3f4e9;
+    --warn: #fff6e0;
+    --warn-line: #f0d48a;
+    --radius: 16px;
+  }
+  /* Always light: matches Google Sites pages, which are white. */
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.65 "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--brand); text-underline-offset: 3px; }
+  a:hover { color: var(--brand-2); }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 20px; }
+
+  /* Hero */
+  .hero {
+    background: linear-gradient(135deg, #1e6b3d 0%, #2f8f57 60%, #46a96c 100%);
+    color: #fff; padding: 48px 0 64px;
+  }
+  .brand { display: flex; align-items: center; gap: 14px; margin-bottom: 22px; }
+  .logo {
+    width: 52px; height: 52px; border-radius: 14px; background: rgba(255,255,255,.18);
+    display: grid; place-items: center; font-size: 28px; flex: none;
+  }
+  .brand small { display: block; opacity: .85; font-size: 13px; letter-spacing: .3px; }
+  .brand strong { font-size: 17px; }
+  .hero h1 { margin: 0 0 8px; font-size: clamp(30px, 5vw, 42px); line-height: 1.15; }
+  .hero p { margin: 0; opacity: .92; max-width: 640px; }
+  .meta { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 8px; }
+  .pill {
+    background: rgba(255,255,255,.16); border: 1px solid rgba(255,255,255,.28);
+    padding: 4px 12px; border-radius: 999px; font-size: 13px; overflow-wrap: anywhere;
+  }
+  body { overflow-x: hidden; }
+  @media (max-width: 520px) {
+    .hero { padding: 32px 0 56px; }
+    section, .toc { padding: 18px 16px; }
+    .wrap { padding: 0 16px; }
+  }
+
+  /* Cards */
+  .summary {
+    margin-top: -36px; display: grid; gap: 12px;
+    grid-template-columns: repeat(auto-fit, minmax(min(190px, 100%), 1fr));
+  }
+  .tile {
+    background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 16px; box-shadow: 0 6px 18px rgba(20, 60, 35, .06);
+  }
+  .tile .ic { font-size: 24px; }
+  .tile b { display: block; margin: 6px 0 2px; }
+  .tile span { color: var(--muted); font-size: 14px; }
+
+  main { padding: 28px 0 10px; }
+  .toc, section {
+    background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 22px 24px; margin: 16px 0;
+  }
+  .toc h2 { margin-top: 0; font-size: 18px; }
+  .toc ol { margin: 0; padding-left: 20px; columns: 2; column-gap: 28px; }
+  .toc li { margin: 3px 0; break-inside: avoid; }
+  @media (max-width: 620px) { .toc ol { columns: 1; } }
+
+  section h2 { margin: 0 0 10px; font-size: 21px; display: flex; gap: 10px; align-items: center; }
+  section h3 { margin: 18px 0 6px; font-size: 17px; }
+  section p { margin: 8px 0; }
+  section ul { margin: 8px 0; padding-left: 22px; }
+  section li { margin: 4px 0; }
+  .num {
+    flex: none; width: 30px; height: 30px; border-radius: 9px; background: var(--mint);
+    color: var(--brand); font-size: 15px; font-weight: 700; display: grid; place-items: center;
+  }
+  .note {
+    background: var(--mint); border-radius: 12px; padding: 12px 14px; margin: 12px 0;
+    border-left: 4px solid var(--brand-2);
+  }
+  .warn { background: var(--warn); border-left-color: var(--warn-line); }
+
+  table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 15px; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { background: var(--mint); color: var(--brand); font-weight: 600; }
+  tr:last-child td { border-bottom: 0; }
+  .tablebox { overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
+
+  /* CTA */
+  .cta {
+    background: linear-gradient(135deg, #1e6b3d, #2f8f57); color: #fff;
+    border-radius: var(--radius); padding: 26px 24px; margin: 22px 0;
+    display: flex; flex-wrap: wrap; gap: 18px; align-items: center; justify-content: space-between;
+  }
+  .cta h2 { margin: 0 0 4px; font-size: 21px; }
+  .cta p { margin: 0; opacity: .92; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 10px; background: #fff; color: #1e6b3d;
+    font-weight: 700; padding: 12px 20px; border-radius: 12px; text-decoration: none; white-space: nowrap;
+  }
+  .btn:hover { color: #14502c; box-shadow: 0 6px 16px rgba(0,0,0,.18); }
+
+  footer { color: var(--muted); font-size: 14px; text-align: center; padding: 14px 0 36px; }
+  footer a { color: var(--muted); }
+
+  @media print {
+    .hero, .cta { background: none !important; color: #000; }
+    .summary { margin-top: 0; }
+    .toc, .cta .btn { display: none; }
+    section, .tile { box-shadow: none; break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="brand">
+      <div class="logo" aria-hidden="true">💰</div>
+      <div><strong>Expense Tracker &amp; Loan Manager</strong><small>by HitBit Codes</small></div>
+    </div>
+    <h1>Privacy Policy</h1>
+    <p>Your money is personal. This policy explains, in plain language, what information the app uses, where it is stored, and the choices you have.</p>
+    <div class="meta">
+      <span class="pill">Effective date: 14 November 2026</span>
+      <span class="pill">Last updated: 14 November 2026</span>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="summary" aria-label="Privacy at a glance">
+    <div class="tile"><div class="ic">📱</div><b>Data stays on your phone</b><span>Your financial records are stored only on your device.</span></div>
+    <div class="tile"><div class="ic">🔑</div><b>No account needed</b><span>No sign-up, no login, no profile on our servers.</span></div>
+    <div class="tile"><div class="ic">🏦</div><b>No bank login</b><span>We never ask for bank, card or wallet credentials.</span></div>
+    <div class="tile"><div class="ic">🚫</div><b>We don't sell data</b><span>We never sell or rent your personal information.</span></div>
+  </div>
+
+  <main>
+    <nav class="toc" aria-label="Contents">
+      <h2>Contents</h2>
+      <ol>
+        <li><a href="#who">Who we are</a></li>
+        <li><a href="#collect">Information the app uses</a></li>
+        <li><a href="#auto">Information collected automatically</a></li>
+        <li><a href="#use">How we use information</a></li>
+        <li><a href="#third">Third-party services</a></li>
+        <li><a href="#ads">Advertising</a></li>
+        <li><a href="#perm">App permissions</a></li>
+        <li><a href="#store">Storage, backup &amp; security</a></li>
+        <li><a href="#share">Sharing &amp; disclosure</a></li>
+        <li><a href="#delete">Retention &amp; deletion</a></li>
+        <li><a href="#rights">Your privacy rights</a></li>
+        <li><a href="#kids">Children's privacy</a></li>
+        <li><a href="#transfer">International transfers</a></li>
+        <li><a href="#changes">Changes to this policy</a></li>
+        <li><a href="#contact">Contact us</a></li>
+      </ol>
+    </nav>
+
+    <section id="who">
+      <h2><span class="num">1</span>Who we are</h2>
+      <p><b>Expense Tracker &amp; Loan Manager</b> (the "App") is developed and published by <b>HitBit Codes</b> ("we", "us", "our"). The App is a personal and small-business money manager for Android: an expense tracker, budget planner, cashbook, bill reminder and loan / IOU tracker.</p>
+      <p>This Privacy Policy applies to the App as distributed on Google Play. By using the App you agree to the practices described here.</p>
+    </section>
+
+    <section id="collect">
+      <h2><span class="num">2</span>Information the app uses</h2>
+      <p>The App is designed to work <b>offline</b>. Everything you enter is saved in the App's private storage on your device. <b>We (HitBit Codes) cannot see, access or receive this information.</b></p>
+
+      <h3>2.1 Financial records you enter</h3>
+      <ul>
+        <li>Expenses, income, categories, amounts, dates, payment methods and notes</li>
+        <li>Loans you borrow or lend, including the name of the other person, expected repayment dates and notes</li>
+        <li>Budgets, recurring bills, opening cash / bank balances and preferred currency</li>
+        <li>Personal and business profile details you choose to add (for example a business name or income sources)</li>
+      </ul>
+      <div class="note">Names of other people that you enter for loans stay on your device. Please only record information you have the right to keep.</div>
+
+      <h3>2.2 Receipt photos</h3>
+      <p>If you attach a receipt, the App opens your phone's camera app. The photo is saved in the App's private storage and linked to that entry. Photos are not uploaded anywhere and are deleted when you remove the attachment or the entry.</p>
+
+      <h3>2.3 Voice input</h3>
+      <p>When you tap a microphone button, the App uses your device's built-in speech recognition service to turn your speech into text. That service is provided by your device or its speech provider (for example Google) and may process the audio under <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">its own privacy policy</a>. The App only receives the resulting text, which you review before saving. <b>The App does not record or store audio.</b></p>
+
+      <h3>2.4 App preferences</h3>
+      <p>Your language, currency, onboarding progress, reminder settings and similar preferences are stored on your device so the App works the way you set it up.</p>
+    </section>
+
+    <section id="auto">
+      <h2><span class="num">3</span>Information collected automatically</h2>
+      <p>To keep the App free, stable and improving, the App uses Google services that collect limited technical information automatically. <b>This never includes the financial records, names, notes or receipt photos you enter.</b></p>
+      <div class="tablebox"><table>
+        <tr><th>Information</th><th>Examples</th><th>Purpose</th></tr>
+        <tr><td>Device &amp; app information</td><td>Device model, Android version, app version, language, screen size</td><td>Compatibility, analytics, crash fixing</td></tr>
+        <tr><td>App usage (analytics)</td><td>Screens opened, features used, session length, app opens</td><td>Understanding which features help users</td></tr>
+        <tr><td>Crash &amp; diagnostic data</td><td>Crash logs, stack traces, device state at the time of a crash</td><td>Finding and fixing bugs</td></tr>
+        <tr><td>Identifiers</td><td>Advertising ID, Firebase installation ID</td><td>Showing ads, measuring ads, analytics</td></tr>
+        <tr><td>Approximate location</td><td>Country / region derived from IP address (no GPS)</td><td>Ad relevance, regional statistics, legal compliance</td></tr>
+      </table></div>
+    </section>
+
+    <section id="use">
+      <h2><span class="num">4</span>How we use information</h2>
+      <ul>
+        <li>To provide the App's features on your device (records, budgets, charts, reminders, reports)</li>
+        <li>To find and fix crashes and improve performance</li>
+        <li>To understand, in aggregate, how features are used so we can improve them</li>
+        <li>To show advertising that keeps the App free</li>
+        <li>To reply when you contact us for support</li>
+        <li>To comply with legal obligations and protect against fraud or abuse</li>
+      </ul>
+      <p>We do <b>not</b> use your financial records for advertising, and we do not build profiles from them - we never receive them.</p>
+    </section>
+
+    <section id="third">
+      <h2><span class="num">5</span>Third-party services</h2>
+      <p>The App uses the following services. Each has its own privacy policy:</p>
+      <div class="tablebox"><table>
+        <tr><th>Service</th><th>Provider</th><th>Used for</th></tr>
+        <tr><td>Google Play Services</td><td>Google LLC</td><td>App delivery and core Android services - <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Privacy Policy</a></td></tr>
+        <tr><td>Google Analytics for Firebase</td><td>Google LLC</td><td>Anonymous usage analytics - <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase privacy</a></td></tr>
+        <tr><td>Firebase Crashlytics</td><td>Google LLC</td><td>Crash reports - <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase privacy</a></td></tr>
+        <tr><td>Google AdMob</td><td>Google LLC</td><td>In-app advertising - <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">How Google uses data in ads</a></td></tr>
+        <tr><td>Device speech recognition</td><td>Your device / speech provider</td><td>Voice-to-text when you use the microphone</td></tr>
+      </table></div>
+      <p>Some of these services may be added or switched on in an app update. When a service is not active in your version, it collects nothing.</p>
+    </section>
+
+    <section id="ads">
+      <h2><span class="num">6</span>Advertising</h2>
+      <p>The App is free and may show ads served by Google AdMob. AdMob may use your device's Advertising ID and approximate location to show and measure ads, and may show personalized ads where the law allows.</p>
+      <ul>
+        <li><b>Your consent:</b> where required (for example in the EEA, UK and Switzerland), the App asks for your consent before personalized ads are shown, and you can change your choice later.</li>
+        <li><b>Opt out of personalized ads:</b> on Android go to <i>Settings &gt; Privacy &gt; Ads</i> (or <i>Google &gt; Ads</i>) and delete or reset your Advertising ID.</li>
+        <li>Learn more about Google's advertising practices at <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">policies.google.com/technologies/ads</a>.</li>
+      </ul>
+    </section>
+
+    <section id="perm">
+      <h2><span class="num">7</span>App permissions</h2>
+      <p>The App only asks for what its features need. Optional permissions can be refused - the rest of the App keeps working.</p>
+      <div class="tablebox"><table>
+        <tr><th>Permission</th><th>Why it is needed</th><th>Required?</th></tr>
+        <tr><td>Microphone</td><td>Voice entry on amount, description, category and other fields</td><td>Optional</td></tr>
+        <tr><td>Notifications</td><td>Bill reminders and budget alerts</td><td>Optional</td></tr>
+        <tr><td>Run at startup</td><td>Re-schedule your reminders after the phone restarts</td><td>Automatic</td></tr>
+        <tr><td>Camera (via your camera app)</td><td>Taking a receipt photo - the App opens the system camera; it does not request direct camera access</td><td>Optional</td></tr>
+        <tr><td>Internet / network state</td><td>Used only by ads, analytics and crash reporting - not for your financial data</td><td>Automatic</td></tr>
+        <tr><td>Advertising ID</td><td>Ads and ad measurement (see section 6)</td><td>Automatic, can be reset</td></tr>
+      </table></div>
+      <p>The App does <b>not</b> request access to your contacts, SMS, call logs, precise location, files outside its own storage, or bank / card details.</p>
+    </section>
+
+    <section id="store">
+      <h2><span class="num">8</span>Storage, backup &amp; security</h2>
+      <ul>
+        <li>Your records and receipt photos are stored in the App's private storage, which other apps cannot read.</li>
+        <li><b>Android backup:</b> if you have turned on backup in your phone settings, Android may include the App's data in your device backup to your own Google account. This is managed by Android and Google, not by us, and you can turn it off in <i>Settings &gt; Google &gt; Backup</i>.</li>
+        <li>Data sent to Google services (section 3) is encrypted in transit.</li>
+        <li>No method of storage or transmission is 100% secure. Protect your phone with a screen lock to keep your records safe.</li>
+      </ul>
+      <div class="note warn">Because your data lives on your phone, uninstalling the App or losing the device can remove your records. Export a CSV or PDF report regularly if you want your own copy.</div>
+    </section>
+
+    <section id="share">
+      <h2><span class="num">9</span>Sharing &amp; disclosure</h2>
+      <p>We do not sell, rent or trade your personal information. Information is shared only:</p>
+      <ul>
+        <li>With the service providers listed in section 5, for the purposes described</li>
+        <li><b>When you choose to share it</b> - for example when you export a CSV file, save or print a PDF report, or email us. You decide where that file or message goes.</li>
+        <li>If required by law, court order or to protect the rights, safety and security of our users or the public</li>
+        <li>As part of a merger, acquisition or sale of the App, in which case this policy continues to apply</li>
+      </ul>
+    </section>
+
+    <section id="delete">
+      <h2><span class="num">10</span>Data retention &amp; deletion</h2>
+      <ul>
+        <li><b>Your records:</b> kept on your device until you delete them. You can delete any entry inside the App, clear all data in <i>Android Settings &gt; Apps &gt; Expense Tracker &amp; Loan Manager &gt; Storage &gt; Clear data</i>, or uninstall the App.</li>
+        <li><b>Analytics &amp; crash data:</b> retained by Google according to Firebase's retention settings (analytics data up to 14 months; crash reports up to 90 days).</li>
+        <li><b>Support emails:</b> kept only as long as needed to help you, then deleted.</li>
+        <li>To ask us to delete analytics data linked to your installation, email <a href="mailto:hitbitcodes@gmail.com">hitbitcodes@gmail.com</a>.</li>
+      </ul>
+    </section>
+
+    <section id="rights">
+      <h2><span class="num">11</span>Your privacy rights</h2>
+      <p>Depending on where you live - including under the EU / UK GDPR, the California Consumer Privacy Act (CCPA / CPRA), India's Digital Personal Data Protection Act 2023 and similar laws - you may have the right to:</p>
+      <ul>
+        <li>Access, correct or delete personal information about you</li>
+        <li>Object to or restrict processing, and withdraw consent (for example for personalized ads)</li>
+        <li>Data portability - you can export your records at any time as CSV or PDF from inside the App</li>
+        <li>Not be discriminated against for exercising your rights</li>
+        <li>Lodge a complaint with your local data protection authority</li>
+      </ul>
+      <p>Since your financial records never reach us, most requests can be handled directly inside the App. For anything else, contact us (section 15). We respond within 30 days.</p>
+      <p><b>California:</b> we do not sell personal information and do not "share" it for cross-context behavioral advertising except through Google AdMob as described above; you can opt out by resetting or deleting your Advertising ID.</p>
+    </section>
+
+    <section id="kids">
+      <h2><span class="num">12</span>Children's privacy</h2>
+      <p>The App is a general-audience finance tool and is <b>not directed to children under 13</b> (or the minimum age required in your country). We do not knowingly collect personal information from children. If you believe a child has provided personal information through the App, contact us and we will take steps to delete it.</p>
+    </section>
+
+    <section id="transfer">
+      <h2><span class="num">13</span>International transfers</h2>
+      <p>The Google services described above may process technical data on servers outside your country, including in the United States. Google applies safeguards such as Standard Contractual Clauses for these transfers. Your financial records are not transferred - they stay on your device.</p>
+    </section>
+
+    <section id="changes">
+      <h2><span class="num">14</span>Changes to this policy</h2>
+      <p>We may update this Privacy Policy when the App changes or when the law requires it. The new version will be posted on this page with an updated "Last updated" date. Significant changes will also be announced in the App or in the Google Play release notes.</p>
+    </section>
+
+    <section id="contact">
+      <h2><span class="num">15</span>Contact us</h2>
+      <p>Questions, requests or concerns about privacy? We're happy to help.</p>
+      <ul>
+        <li><b>Developer:</b> HitBit Codes</li>
+        <li><b>Email:</b> <a href="mailto:hitbitcodes@gmail.com">hitbitcodes@gmail.com</a></li>
+        <li><b>App:</b> <a href="https://play.google.com/store/apps/details?id=com.hitbitcodes.expensemanager" target="_blank" rel="noopener">Expense Tracker &amp; Loan Manager on Google Play</a></li>
+      </ul>
+    </section>
+
+    <div class="cta">
+      <div>
+        <h2>💚 Take control of your money</h2>
+        <p>Expense tracker, budget planner, cashbook and loan manager - offline and private.</p>
+      </div>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.hitbitcodes.expensemanager" target="_blank" rel="noopener">
+        <span aria-hidden="true">▶</span> Get it on Google Play
+      </a>
+    </div>
+  </main>
+
+  <footer>
+    © 2026 HitBit Codes · <a href="https://play.google.com/store/apps/details?id=com.hitbitcodes.expensemanager" target="_blank" rel="noopener">Expense Tracker &amp; Loan Manager - Expense tracker, budget planner &amp; IOU loan tracker for Android</a> · <a href="mailto:hitbitcodes@gmail.com">hitbitcodes@gmail.com</a>
+  </footer>
+</div>
+
+</body>
+</html>
